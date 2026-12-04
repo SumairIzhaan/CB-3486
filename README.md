@@ -3,7 +3,7 @@
 An autonomous line-following and pick-and-place logistics robot developed in simulation (**CoppeliaSim**) and deployed on **STM32** hardware. The robot navigates complex arena transitions using **Reinforcement Learning + PID control**, classifies color-coded crates via a **TCS 3200 RGB sensor**, and transports payloads to target zones using an electromagnetic actuator—completing the full run in **1 minute 15 seconds** (against a 7-minute competition limit).
 
 ## Demo Videos
-* **Full Run & Project Demo:** [Watch Demo Video]([ADD_YOUR_VIDEO_LINK_HERE](https://youtu.be/DaT9DhwCmvw))
+* **Full Run & Project Demo:** [Watch Demo Video](https://youtu.be/DaT9DhwCmvw)
 
 ## Key Technical Highlights
 * **Hybrid Navigation & Control:** Combined **PID control** with **Reinforcement Learning** (C/Python) to process real-time IR sensor array feedback and handle sharp turns and line transitions reliably.
